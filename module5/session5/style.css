@@ -1,0 +1,46 @@
+body {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #f4efe6; /* Colour 1 (Hex): warm fest cream */
+    color: rgb(7, 68, 92);    /* Colour 2 (rgb): deep teal */
+}
+
+header {
+    color: antiquewhite;          /* Colour 3 (Name): fest accent text */
+    background-color: #16324f;  /* Colour 4 (Hex): midnight fest navy */
+    padding: 20px;
+}
+
+/* Group selector: styles h1 and h2 together */
+h1, h2 {
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: gold;
+}
+main {
+    background-color: rgb(7, 68, 92);
+    color: antiquewhite;
+    padding: 20px;
+}
+
+article {
+    background-color: #1e4b61;  /* Colour 5 (Hex): card surface */
+    padding: 16px;
+    margin-bottom: 16px;
+    border-left: 4px solid gold;  /* Colour name: fest highlight */
+}
+
+footer {
+    text-align: center;
+    background-color: #0b0d10;  /* Hex: dark footer */
+    color: antiquewhite;
+    padding: 12px;
+}
+
+/* Descendant selector: styles paragraphs inside the footer */
+footer p {
+    margin: 0;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    background-color: aliceblue;
+}

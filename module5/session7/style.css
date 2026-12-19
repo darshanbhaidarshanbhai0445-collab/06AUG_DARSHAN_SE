@@ -1,0 +1,226 @@
+body {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #f4efe6; /* Colour 1 (Hex): warm fest cream */
+    color: rgb(7, 68, 92);    /* Colour 2 (rgb): deep teal */
+}
+
+header {
+    color: antiquewhite;          /* Colour 3 (Name): fest accent text */
+    background-color: #16324f;  /* Colour 4 (Hex): midnight fest navy */
+    padding: 20px;
+}
+
+/* Group selector: styles h1 and h2 together */
+h1, h2 {
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: gold;
+}
+main {
+    background-color: rgb(7, 68, 92);
+    color: antiquewhite;
+    padding: 20px;
+}
+
+.art-1 {
+    background-color: #1e4b61;  /* Colour 5 (Hex): card surface */
+    padding: 16px;
+    margin-bottom: 16px;
+    border-left: 4px solid gold;  /* Colour name: fest highlight */
+}
+
+.art-2{
+    background-color: #1e4b61;  /* Colour 5 (Hex): card surface */
+    padding: 26px;
+    margin-bottom: 16px;
+    border-left: 4px solid gold;  /* Colour name: fest highlight */    
+}
+
+.pass-flexbox{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-evenly;
+    gap: 16px;
+}
+
+
+.pass{
+    border-style: groove;
+    width: 220px;
+    padding: 16px;
+    border: 2px solid gold;
+    margin: 12px;
+    /* display: inline-block; */
+    box-sizing: border-box;
+}
+
+
+
+.pass:hover{
+    background-color: #0b0d10;
+    transition: all 4s ease;
+    box-shadow: 0 0 12px gold;
+    cursor: pointer;
+
+}
+
+footer {
+    text-align: center;
+    background-color: #0b0d10;  /* Hex: dark footer */
+    color: antiquewhite;
+    padding: 12px;
+}
+
+/* Descendant selector: styles paragraphs inside the footer */
+footer p {
+    margin: 0;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+
+.register-btn {
+    position:fixed;
+    bottom: 20px;
+    right:  20px;
+
+    background-color: gold;
+    color: #16324f;
+
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.full-pass{
+    position: relative;
+}
+
+.popular-badge{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: gold;
+    padding: 5px 10px;
+    color:#16324f;
+    font-size: 15px; font-weight: bold;
+    border-radius: 5px;
+}
+
+
+.schedule-box{
+    display: flex;
+    flex-direction: row;
+    align-content: center;
+    text-align: justify;
+    gap: 16px;
+    border-left: 4px solid gold;
+}
+
+.slot{
+    border: 2px solid gold;
+    padding: 16px;
+    flex: 1;
+
+}
+
+.slot-first{
+    margin-left: 10px;
+    flex: 2;
+}
+
+/* Grid Layout */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 100px);
+    gap: 10px;
+}
+
+.tile {
+    background-color: #16324f;
+    color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Navigation baar style */
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+}
+
+.main-header h1 {
+    margin: 0;
+}
+
+.main-nav {
+    display: flex;
+    gap: 16px;
+    position: relative;
+}
+
+.main-nav a{
+    text-decoration: none;
+    color: gold;
+    background-color: #1e4b61;
+    padding: 16px;
+    border-radius: 15px;
+}
+
+
+/* Media Queries */
+
+@media (max-width: 768px) {
+
+    /* Stack pass cards vertically */
+    .pass-flexbox {
+        flex-direction: column;
+    }
+
+    /* Stack header title above navigation */
+    .main-header {
+        flex-direction: column;
+    }
+
+    /* Gallery: 2 columns and 4 rows */
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(4, 100px);
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(8, 100px);
+    }
+
+    body{
+        background-color:  rgb(7, 68, 92);
+    }
+
+    header{
+        width: 120%;
+    }
+
+}

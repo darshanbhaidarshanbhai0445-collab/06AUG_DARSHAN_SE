@@ -1,0 +1,304 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>StayNest - Home</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Shared custom CSS -->
+    <link rel="stylesheet" href="custom.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">StayNest</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active"
+                            aria-current="page"
+                            href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                            href="listings.html">Listings</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                            href="index.html#contact">Contact</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- HOME CONTENT -->
+    <main class="container my-4" id="home">
+
+        <h1 class="display-5 fw-bold text-center text-primary">
+            Welcome to StayNest
+        </h1>
+
+        <p class="lead text-center text-secondary">
+            Find affordable and comfortable PG accommodations
+            that suit your budget and lifestyle. Explore different
+            locations and choose a place that feels like home.
+        </p>
+
+
+        <!-- CAROUSEL -->
+        <div id="pgCarousel"
+            class="carousel slide mb-4"
+            data-bs-ride="carousel">
+
+            <div class="carousel-indicators">
+
+                <button type="button" data-bs-target="#pgCarousel"
+                    data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1">
+                </button>
+
+                <button type="button" data-bs-target="#pgCarousel"
+                    data-bs-slide-to="1" aria-label="Slide 2">
+                </button>
+
+                <button type="button" data-bs-target="#pgCarousel"
+                    data-bs-slide-to="2" aria-label="Slide 3">
+                </button>
+
+            </div>
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="https://images.pexels.com/photos/7969104/pexels-photo-7969104.jpeg"
+                        class="d-block w-100"
+                        alt="Comfortable PG room">
+
+                    <div class="carousel-caption">
+                        <h5>Find Your Perfect Stay</h5>
+                        <p>Comfortable rooms at affordable prices.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://images.pexels.com/photos/4907208/pexels-photo-4907208.jpeg"
+                        class="d-block w-100"
+                        alt="Modern PG accommodation">
+
+                    <div class="carousel-caption">
+                        <h5>Live Comfortably</h5>
+                        <p>Explore PG accommodations across cities.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://images.pexels.com/photos/7968294/pexels-photo-7968294.jpeg"
+                        class="d-block w-100"
+                        alt="Shared accommodation">
+
+                    <div class="carousel-caption">
+                        <h5>Your Home Away From Home</h5>
+                        <p>Choose the right place for your lifestyle.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev"
+                type="button"
+                data-bs-target="#pgCarousel"
+                data-bs-slide="prev">
+
+                <span class="carousel-control-prev-icon"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+
+            <button class="carousel-control-next"
+                type="button"
+                data-bs-target="#pgCarousel"
+                data-bs-slide="next">
+
+                <span class="carousel-control-next-icon"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+
+        </div>
+
+
+        <!-- WHY CHOOSE US -->
+        <section class="py-4">
+
+            <h2 class="text-center fw-bold mb-4">
+                Why Choose Us?
+            </h2>
+
+            <div class="row text-center">
+
+                <div class="col-12 col-md-4 mb-3">
+
+                    <h3 class="fs-4 fw-bold">Verified Owners</h3>
+
+                    <p class="text-secondary">
+                        Find trusted PG owners.
+                        Stay with greater confidence.
+                    </p>
+
+                </div>
+
+                <div class="col-12 col-md-4 mb-3">
+
+                    <h3 class="fs-4 fw-bold">Meals Included</h3>
+
+                    <p class="text-secondary">
+                        Enjoy convenient meal facilities.
+                        Make everyday living easier.
+                    </p>
+
+                </div>
+
+                <div class="col-12 col-md-4 mb-3">
+
+                    <h3 class="fs-4 fw-bold">Near Bus Stop</h3>
+
+                    <p class="text-secondary">
+                        Choose convenient locations.
+                        Make daily travel easier.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ENQUIRY FORM -->
+        <section id="contact" class="p-4">
+
+            <h2 class="text-center text-primary fw-bold mb-4">
+                Enquiry Form
+            </h2>
+
+            <form>
+
+                <div class="mb-3">
+                    <label for="name" class="form-label">
+                        Full Name
+                    </label>
+
+                    <input type="text" class="form-control"
+                        id="name" placeholder="Enter your name">
+                </div>
+
+                <div class="mb-3">
+                    <label for="email" class="form-label">
+                        Email Address
+                    </label>
+
+                    <input type="email" class="form-control"
+                        id="email" placeholder="Enter your email"
+                        required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="city" class="form-label">
+                        Select City
+                    </label>
+
+                    <select class="form-select" id="city">
+                        <option selected disabled>Choose your city</option>
+                        <option>Ahmedabad</option>
+                        <option>Rajkot</option>
+                        <option>Surat</option>
+                        <option>Vadodara</option>
+                    </select>
+                </div>
+
+                <div class="mb-3 form-check">
+                    <input type="checkbox"
+                        class="form-check-input" id="agreement">
+
+                    <label class="form-check-label" for="agreement">
+                        I agree to be contacted
+                    </label>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Submit Enquiry
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer py-4">
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-md-4 text-center">
+                    <h5>About StayNest</h5>
+                    <p>Find comfortable PG accommodations.</p>
+                    <p>Your home away from home.</p>
+                </div>
+
+                <div class="col-md-4 text-center">
+                    <h5>Popular Areas</h5>
+                    <p>Ahmedabad and Rajkot.</p>
+                    <p>Surat and Vadodara.</p>
+                </div>
+
+                <div class="col-md-4 text-center">
+                    <h5>Contact Us</h5>
+                    <p>Email: staynest@example.com</p>
+                    <p>Available for your enquiries.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

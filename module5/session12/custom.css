@@ -1,0 +1,46 @@
+
+/* StayNest brand colour */
+:root {
+    --brand-color: #16324f;
+}
+
+/* Primary button */
+.btn.btn-primary {
+    background-color: var(--brand-color);
+    border-color: var(--brand-color);
+}
+
+/* Card border */
+.card.listing {
+    border: 2px solid var(--brand-color);
+}
+
+/* Navbar brand font */
+.navbar .navbar-brand {
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+/* Active navbar link */
+.navbar .navbar-nav .nav-link.active {
+    border-bottom: 3px solid var(--brand-color);
+}
+
+/* Footer */
+.site-footer {
+    background-color: var(--brand-color);
+    color: white;
+}
+
+/* Responsive carousel images */
+.carousel-item img {
+    height: 350px;
+    object-fit: cover;
+}
+
+/* PG Listing Images */
+.listing .card-img-top {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}

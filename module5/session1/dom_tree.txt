@@ -1,0 +1,20 @@
+dom tree of example.com 
+
+document
+html
+    head
+    meta
+    link
+    meta
+    title
+    style
+    body
+    svg
+        path
+        g
+            path
+            use
+    p
+    a
+    script
+

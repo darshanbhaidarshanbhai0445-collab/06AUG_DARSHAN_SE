@@ -1,0 +1,537 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>StayNest - PG Finder</title>
+
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+     <link rel="stylesheet" href="custom.css">
+
+    <style>
+        body {
+            background-color: #f5f7fa;
+        }
+
+        .listing img {
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .carousel-item img {
+            height: 350px;
+            object-fit: cover;
+        }
+
+        .section-heading {
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- 1. NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="#home">
+                StayNest
+            </a>
+
+            <!-- Navbar toggler -->
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <!-- Navbar links -->
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#listings">Listings</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- MAIN CONTAINER -->
+    <div class="container my-4" id="home">
+
+        <h1>Welcome to StayNest</h1>
+
+        <p>
+            Find affordable and comfortable PG accommodations
+            that suit your budget and lifestyle. Explore different
+            locations and choose a place that feels like home.
+        </p>
+
+
+        <!-- 2. MAIN ROW -->
+        <div class="row">
+
+            <!-- FILTER COLUMN -->
+            <div class="col-md-3">
+
+                <h3>Filters</h3>
+
+                <p>City</p>
+                <p>Rent Range</p>
+                <p>Gender</p>
+                <p>Sharing</p>
+
+            </div>
+
+
+            <!-- LISTINGS COLUMN -->
+            <div class="col-md-9">
+
+                <h2 class="section-heading">Available PGs</h2>
+
+
+                <!-- 3. CAROUSEL -->
+                <div id="pgCarousel" class="carousel slide mb-4"
+                    data-bs-ride="carousel">
+
+                    <!-- Indicators -->
+                    <div class="carousel-indicators">
+
+                        <button type="button"
+                            data-bs-target="#pgCarousel"
+                            data-bs-slide-to="0"
+                            class="active"
+                            aria-current="true"
+                            aria-label="Slide 1">
+                        </button>
+
+                        <button type="button"
+                            data-bs-target="#pgCarousel"
+                            data-bs-slide-to="1"
+                            aria-label="Slide 2">
+                        </button>
+
+                        <button type="button"
+                            data-bs-target="#pgCarousel"
+                            data-bs-slide-to="2"
+                            aria-label="Slide 3">
+                        </button>
+
+                    </div>
+
+
+                    <!-- Carousel slides -->
+                    <div class="carousel-inner">
+
+                        <div class="carousel-item active">
+
+                            <img src="https://images.pexels.com/photos/7969104/pexels-photo-7969104.jpeg"
+                                class="d-block w-100"
+                                alt="Comfortable PG room">
+
+                            <div class="carousel-caption">
+                                <h5>Find Your Perfect Stay</h5>
+                                <p>Comfortable rooms at affordable prices.</p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="carousel-item">
+
+                            <img src="https://images.pexels.com/photos/4907208/pexels-photo-4907208.jpeg"
+                                class="d-block w-100"
+                                alt="Modern PG accommodation">
+
+                            <div class="carousel-caption">
+                                <h5>Live Comfortably</h5>
+                                <p>Explore PG accommodations across cities.</p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="carousel-item">
+
+                            <img src="https://images.pexels.com/photos/7968294/pexels-photo-7968294.jpeg"
+                                class="d-block w-100"
+                                alt="Beautiful shared accommodation">
+
+                            <div class="carousel-caption">
+                                <h5>Your Home Away From Home</h5>
+                                <p>Choose the right place for your lifestyle.</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Previous button -->
+                    <button class="carousel-control-prev"
+                        type="button"
+                        data-bs-target="#pgCarousel"
+                        data-bs-slide="prev">
+
+                        <span class="carousel-control-prev-icon"></span>
+                        <span class="visually-hidden">Previous</span>
+
+                    </button>
+
+
+                    <!-- Next button -->
+                    <button class="carousel-control-next"
+                        type="button"
+                        data-bs-target="#pgCarousel"
+                        data-bs-slide="next">
+
+                        <span class="carousel-control-next-icon"></span>
+                        <span class="visually-hidden">Next</span>
+
+                    </button>
+
+                </div>
+
+
+                <!-- 4. PG CARDS -->
+                <div id="listings">
+
+                    <h2 class="section-heading">Explore PG Listings</h2>
+
+                    <div class="row">
+
+                        <!-- Card 1 -->
+                        <div class="col-12 col-sm-6 col-lg-4 mb-3">
+
+                            <div class="card listing h-100">
+
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5XWOg5-t5a4BhEeXPMJavFmdhJGavyDBAOOvrXWeU-A&s=10" class="card-img-top"
+                                    alt="Sunshine PG room">
+
+                                <div class="card-body">
+
+                                    <h5 class="card-title">Sunshine PG</h5>
+
+                                    <p class="card-text">
+                                        City: Ahmedabad
+                                    </p>
+
+                                    <p class="card-text">
+                                        Rent: ₹6,000
+                                    </p>
+
+                                    <a href="#contact" class="btn btn-primary">
+                                        View
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Card 2 -->
+                        <div class="col-12 col-sm-6 col-lg-4 mb-3">
+
+                            <div class="card listing h-100">
+
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmzy-AQZQQTcvnYy7iLWyOcjUHagiO3xYeARb-ku4zZg&s=10" class="card-img-top"
+                                    alt="Green Nest PG room">
+
+                                <div class="card-body">
+
+                                    <h5 class="card-title">Green Nest PG</h5>
+
+                                    <p class="card-text">City: Rajkot</p>
+
+                                    <p class="card-text">Rent: ₹8,000</p>
+
+                                    <a href="#contact" class="btn btn-primary">
+                                        View
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Card 3 -->
+                        <div class="col-12 col-sm-6 col-lg-4 mb-3">
+
+                            <div class="card listing h-100">
+
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhhEGIW18jOfyMj5W2TVmewvjl5PZ6HicpKQDsCea73w&s=10" class="card-img-top"
+                                    alt="Comfort Stay room">
+
+                                <div class="card-body">
+
+                                    <h5 class="card-title">Comfort Stay</h5>
+
+                                    <p class="card-text">City: Surat</p>
+
+                                    <p class="card-text">Rent: ₹5,500</p>
+
+                                    <a href="#contact" class="btn btn-primary">
+                                        View
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Card 4 -->
+                        <div class="col-12 col-sm-6 col-lg-4 mb-3">
+
+                            <div class="card listing h-100">
+
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkaOoyl8htcOB_ervQyW50AY-kvN6WsNf6nWV5_vSwKA&s=10" class="card-img-top"
+                                    alt="Royal Residency room">
+
+                                <div class="card-body">
+
+                                    <h5 class="card-title">Royal Residency</h5>
+
+                                    <p class="card-text">City: Vadodara</p>
+
+                                    <p class="card-text">Rent: ₹9,000</p>
+
+                                    <a href="#contact" class="btn btn-primary">
+                                        View
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Card 5 -->
+                        <div class="col-12 col-sm-6 col-lg-4 mb-3">
+
+                            <div class="card listing h-100">
+
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8aQyJxbSOGDDhysM8oNu3K-FFqOrr6sDGpLv86bSpXw&s=10" class="card-img-top"
+                                    alt="Happy Homes PG room">
+
+                                <div class="card-body">
+
+                                    <h5 class="card-title">Happy Homes PG</h5>
+
+                                    <p class="card-text">City: Ahmedabad</p>
+
+                                    <p class="card-text">Rent: ₹7,500</p>
+
+                                    <a href="#contact" class="btn btn-primary">
+                                        View
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Card 6 -->
+                        <div class="col-12 col-sm-6 col-lg-4 mb-3">
+
+                            <div class="card listing h-100">
+
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzlQa68wkF726FZ1SiTGNE6w6-GTGaYO6KtaTHz32FZA&s=10" class="card-img-top"
+                                    alt="City Living PG room">
+
+                                <div class="card-body">
+
+                                    <h5 class="card-title">City Living PG</h5>
+
+                                    <p class="card-text">City: Rajkot</p>
+
+                                    <p class="card-text">Rent: ₹11,000</p>
+
+                                    <a href="#contact" class="btn btn-primary">
+                                        View
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- 5. ENQUIRY FORM -->
+                <div id="contact" class="mt-4">
+
+                    <h2 class="section-heading">Enquiry Form</h2>
+
+                    <form>
+
+                        <!-- Name -->
+                        <div class="mb-3">
+
+                            <label for="name" class="form-label">
+                                Full Name
+                            </label>
+
+                            <input type="text"
+                                class="form-control"
+                                id="name"
+                                placeholder="Enter your name">
+
+                        </div>
+
+
+                        <!-- Email -->
+                        <div class="mb-3">
+
+                            <label for="email" class="form-label">
+                                Email Address
+                            </label>
+
+                            <input type="email"
+                                class="form-control"
+                                id="email"
+                                placeholder="Enter your email"
+                                required>
+
+                        </div>
+
+
+                        <!-- City Select -->
+                        <div class="mb-3">
+
+                            <label for="city" class="form-label">
+                                Select City
+                            </label>
+
+                            <select class="form-select" id="city">
+
+                                <option selected disabled>
+                                    Choose your city
+                                </option>
+
+                                <option>Ahmedabad</option>
+                                <option>Rajkot</option>
+                                <option>Surat</option>
+                                <option>Vadodara</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- Checkbox -->
+                        <div class="mb-3 form-check">
+
+                            <input type="checkbox"
+                                class="form-check-input"
+                                id="agreement">
+
+                            <label class="form-check-label" for="agreement">
+                                I agree to be contacted
+                            </label>
+
+                        </div>
+
+
+                        <!-- Submit button -->
+                        <button type="submit" class="btn btn-primary">
+                            Submit Enquiry
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- 4. PAGE FOOTER -->
+    <footer class="site-footer py-4">
+
+        <div class="container">
+
+            <div class="row">
+
+                <!-- About column -->
+                <div class="col-md-4 text-center">
+
+                    <h5>About StayNest</h5>
+                    <p>Find comfortable PG accommodations.</p>
+
+                </div>
+
+
+                <!-- Areas column -->
+                <div class="col-md-4 text-center">
+
+                    <h5>Popular Areas</h5>
+                    <p>Ahmedabad | Rajkot | Surat</p>
+
+                </div>
+
+
+                <!-- Contact column -->
+                <div class="col-md-4 text-center">
+
+                    <h5>Contact Us</h5>
+                    <p>Email: staynest@example.com</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- Bootstrap JavaScript Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

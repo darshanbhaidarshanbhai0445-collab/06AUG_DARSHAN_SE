@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enquiry</title>
+</head>
+<body>
+    <header>
+        <h1 class="master-heading-01">Artificial Hub</h1>
+        <nav>
+            <a href="/Session - 04/rewrite_index.html" target="_blank">Home</a> |
+            <a href="enquiry.html" target="_blank">Enquiry</a>
+            <a href="/Session - 04/faculty.html">Faculty</a>
+        </nav>
+        <hr>
+    </header>
+
+    <main>
+        <article>
+            <h2>Enquiry Form</h2>
+
+            <form method="get">
+                <label for="Student_name">Enter Your Full Name:</label>
+                <input type="text" id="Student_name" name="student-name" minlength="3" required><br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" name="parent-email" id="email" required><br><br>
+
+                <label for="phone">Phone:</label>
+                <input type="tel" name="parent-phone" id="phone" pattern="[0-9]{10}" title="Please enter a valid 10-digit phone number" required><br><br>
+
+                <label for="Age">Age:</label>
+                <input type="number" name="student-age" id="Age" min="5" max="18" required><br><br>
+
+                <label for="Subject">Select Subject:</label>
+                <select name="Subject-list" id="Subject" required>
+                    <option value="">Choose a Subject</option>
+                    <option value="Python">Python</option>
+                    <option value="Machine Learning">Machine Learning</option>
+                    <option value="Data Science">Data Science</option>
+                    <option value="Agentic AI">Agentic AI</option>
+                    <option value="Productivity Tips">Productivity Tips</option>
+                </select><br><br>
+
+                <label>Select Mode:</label>
+                <input type="radio" name="on-off" id="online" value="online" required>
+                <label for="online">Online</label>
+                <input type="radio" name="on-off" id="offline" value="offline">
+                <label for="offline">Offline</label><br><br>
+
+                <label for="msg">Any Message for us:</label><br>
+                <textarea name="instruction" id="msg" cols="40" rows="4"></textarea><br><br>
+
+                <button type="submit">Submit Enquiry</button>
+            </form>
+        </article>
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 Artificial Hub</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,28 @@
+
+/* StayNest brand colour */
+:root {
+    --brand-color: #16324f;
+}
+
+/* 1. Override Bootstrap primary buttons */
+.btn.btn-primary {
+    background-color: var(--brand-color);
+    border-color: var(--brand-color);
+}
+
+/* 2. Override card border */
+.card.listing {
+    border: 2px solid var(--brand-color);
+}
+
+/* 3. Change navbar brand font */
+.navbar .navbar-brand {
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+/* 4. Footer styling */
+.site-footer {
+    background-color: var(--brand-color);
+    color: white;
+}
